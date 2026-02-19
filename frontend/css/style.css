@@ -1,0 +1,245 @@
+/* ─── Reset & Base ─────────────────────────────────────── */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #F0F4FF;
+    color: #212121;
+    direction: rtl;
+    min-height: 100vh;
+}
+
+/* ─── Navbar ────────────────────────────────────────────── */
+.navbar {
+    background: #1A237E;
+    color: white;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+.navbar .brand { font-size: 1.3rem; font-weight: 700; }
+.navbar .brand span { color: #90CAF9; }
+.navbar .user-info { display: flex; align-items: center; gap: 12px; font-size: 0.9rem; }
+.navbar .user-role {
+    background: #0D47A1;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+}
+.btn-logout {
+    background: #EF5350;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+.btn-logout:hover { background: #C62828; }
+
+/* ─── Alert ─────────────────────────────────────────────── */
+.alert {
+    display: none;
+    padding: 12px 18px;
+    margin: 12px 24px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+.alert-success { background: #E8F5E9; color: #2E7D32; border-right: 4px solid #4CAF50; }
+.alert-error   { background: #FFEBEE; color: #B71C1C; border-right: 4px solid #F44336; }
+
+/* ─── Container ─────────────────────────────────────────── */
+.container { max-width: 900px; margin: 0 auto; padding: 24px 16px; }
+
+/* ─── Auth Page ─────────────────────────────────────────── */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1A237E 0%, #0D47A1 100%);
+}
+.auth-card {
+    background: white;
+    padding: 36px 32px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+.auth-logo {
+    text-align: center;
+    margin-bottom: 24px;
+}
+.auth-logo h1 { color: #1A237E; font-size: 1.6rem; }
+.auth-logo p  { color: #757575; font-size: 0.85rem; }
+
+/* Tabs */
+.tabs { display: flex; margin-bottom: 24px; border-bottom: 2px solid #E0E0E0; }
+.tab-btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: #757575;
+    font-weight: 600;
+}
+.tab-btn.active { color: #1A237E; border-bottom: 3px solid #1A237E; margin-bottom: -2px; }
+
+/* Form */
+.form-group { margin-bottom: 16px; }
+.form-group label { display: block; margin-bottom: 6px; font-size: 0.9rem; color: #424242; }
+.form-group input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #E0E0E0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: border 0.2s;
+    text-align: right;
+}
+.form-group input:focus { outline: none; border-color: #1A237E; }
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: #1A237E;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s;
+}
+.btn-primary:hover { background: #0D47A1; }
+
+/* ─── Stats Cards ────────────────────────────────────────── */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border-top: 4px solid #1A237E;
+}
+.stat-card .stat-value { font-size: 2rem; font-weight: 700; color: #1A237E; }
+.stat-card .stat-label { font-size: 0.85rem; color: #757575; margin-top: 4px; }
+
+/* ─── Search Bar ─────────────────────────────────────────── */
+.search-section {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin-bottom: 24px;
+}
+.search-section h2 { margin-bottom: 14px; color: #1A237E; }
+.search-bar { display: flex; gap: 10px; }
+.search-bar input {
+    flex: 1;
+    padding: 10px 16px;
+    border: 1.5px solid #E0E0E0;
+    border-radius: 8px;
+    font-size: 1rem;
+    text-align: right;
+}
+.search-bar input:focus { outline: none; border-color: #1A237E; }
+.btn-search {
+    padding: 10px 24px;
+    background: #1A237E;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+.btn-search:hover { background: #0D47A1; }
+
+/* ─── Word Card ──────────────────────────────────────────── */
+.word-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+.word-header {
+    background: #1A237E;
+    color: white;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.word-title { font-size: 1.4rem; font-weight: 700; }
+.fav-btn {
+    background: none;
+    border: none;
+    color: #90CAF9;
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.fav-btn:hover, .fav-btn.favorited { color: #FF1744; }
+.word-body { padding: 16px 20px; }
+.word-section { margin-bottom: 12px; }
+.label { font-weight: 600; color: #1A237E; font-size: 0.9rem; }
+.word-section p { margin-top: 4px; color: #424242; line-height: 1.6; }
+.example { font-style: italic; color: #555; }
+.root-badge, .lesson-badge {
+    display: inline-block;
+    background: #E3F2FD;
+    color: #0D47A1;
+    padding: 3px 12px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    margin-top: 4px;
+}
+.lesson-badge { background: #F3E5F5; color: #6A1B9A; }
+
+/* ─── Leaderboard ────────────────────────────────────────── */
+.lb-row {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+    gap: 14px;
+}
+.lb-row.lb-me { background: #E3F2FD; border-right: 4px solid #1A237E; }
+.lb-rank  { font-size: 1.3rem; min-width: 40px; text-align: center; }
+.lb-name  { flex: 1; font-weight: 600; }
+.lb-points   { color: #1A237E; font-weight: 700; }
+.lb-exercises { color: #757575; font-size: 0.85rem; }
+
+/* ─── Section Card ───────────────────────────────────────── */
+.section-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin-bottom: 24px;
+}
+.section-card h2 {
+    color: #1A237E;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #E3F2FD;
+}
+
+/* ─── Misc ───────────────────────────────────────────────── */
+.loading    { color: #757575; text-align: center; padding: 20px; }
+.no-results { color: #9E9E9E; text-align: center; padding: 20px; font-style: italic; }

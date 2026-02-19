@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المعجم التفاعلي — الترتيب</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="brand">📚 المعجم <span>التفاعلي</span></div>
+  <div class="user-info">
+    <span id="user-name">...</span>
+    <span class="user-role" id="user-role">...</span>
+    <a href="dashboard.html" style="color:#90CAF9; font-size:0.85rem;">🏠 الرئيسية</a>
+    <button class="btn-logout" onclick="logout()">خروج</button>
+  </div>
+</nav>
+
+<div id="alert" class="alert"></div>
+
+<div class="container">
+  <div class="section-card">
+    <h2>🏆 ترتيب الطلاب</h2>
+    <div id="leaderboard-list">
+      <p class="loading">جاري التحميل...</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/student.js"></script>
+<script>
+  requireLogin();
+  loadUserInfo();
+  loadLeaderboard();
+</script>
+</body>
+</html>

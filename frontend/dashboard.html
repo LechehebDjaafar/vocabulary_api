@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المعجم التفاعلي — لوحة التحكم</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="brand">📚 المعجم <span>التفاعلي</span></div>
+  <div class="user-info">
+    <span id="user-name">...</span>
+    <span class="user-role" id="user-role">...</span>
+    <a href="leaderboard.html" style="color:#90CAF9; font-size:0.85rem;">🏆 الترتيب</a>
+    <button class="btn-logout" onclick="logout()">خروج</button>
+  </div>
+</nav>
+
+<div id="alert" class="alert"></div>
+
+<div class="container">
+
+  <!-- Stats -->
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-value" id="stat-points">—</div>
+      <div class="stat-label">مجموع النقاط</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value" id="stat-exercises">—</div>
+      <div class="stat-label">تمارين مكتملة</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value" id="stat-correct">—</div>
+      <div class="stat-label">إجابات صحيحة</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value" id="stat-rate">—</div>
+      <div class="stat-label">نسبة النجاح</div>
+    </div>
+  </div>
+
+  <!-- Search -->
+  <div class="search-section">
+    <h2>🔍 البحث عن كلمة</h2>
+    <form class="search-bar" onsubmit="searchWord(event)">
+      <input type="text" id="search_input" placeholder="ابحث عن كلمة... مثال: الفصاحة">
+      <button type="submit" class="btn-search">بحث</button>
+    </form>
+  </div>
+
+  <!-- Results -->
+  <div id="results"></div>
+
+  <!-- Favorites -->
+  <div class="section-card">
+    <h2>♥ المفضلة</h2>
+    <div id="favorites-list">
+      <p class="loading">جاري التحميل...</p>
+    </div>
+  </div>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/vocabulary.js"></script>
+<script src="js/student.js"></script>
+<script>
+  requireLogin();
+  loadUserInfo();
+  loadStats();
+  loadFavorites();
+</script>
+</body>
+</html>
